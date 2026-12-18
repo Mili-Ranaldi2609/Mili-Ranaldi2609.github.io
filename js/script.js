@@ -19,8 +19,17 @@ const translations = {
         proj3_desc: "Automatización de flujos operativos (RPA) mediante control visual e integración de eventos del sistema.",
         proj4_desc: "Análisis de la dinámica productiva de hidrocarburos en la Cuenca Cuyana.",
         view_project: "Ver Proyecto",
-        project_metric: "mejora en eficiencia operativa",
         project_progress: "En desarrollo",
+        proj4_desc: "Análisis de producción de hidrocarburos mediante análisis exploratorio, ingeniería de características, modelos predictivos y segmentación de pozos maduros.",
+        proj4_metric: "registros históricos analizados",
+
+        edu_certification: "CERTIFICACIÓN",
+
+        edu2_date: "Agosto - Noviembre 2026 · 160 horas",
+
+        badge_completed: "Finalizado y aprobado",
+
+        view_certificate: "Ver certificado",
 
         exp_title: "Experiencia Profesional",
         exp1_role: "Pasante de Inteligencia & Desarrollo",
@@ -72,6 +81,12 @@ const translations = {
         view_project: "View Project",
         project_metric: "improvement in operational efficiency",
         project_progress: "In development",
+        proj4_desc: "Hydrocarbon production analysis using exploratory data analysis, feature engineering, predictive models and mature well clustering.",
+        proj4_metric: "historical records analyzed",
+        edu_certification: "CERTIFICATION",
+        edu2_date: "August - November 2026 · 160 hours",
+        badge_completed: "Successfully completed",
+        view_certificate: "View certificate",
 
         exp_title: "Professional Experience",
         exp1_role: "Intelligence & Development Intern",
